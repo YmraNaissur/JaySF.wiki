@@ -1,0 +1,7 @@
+This lesson describes the difference between **single database connection**, which can handle only one user connection at a time, and a **connection pool**, which allows to handle multiple user connections simultaneously.
+You'll learn how to setup **connection pool**, which allows you to establish connection to the database and make queries from the Java code. You will make all necessary setup steps and finally create a simple test servlet to check the connection.
+1. Define **connection pool** in [META-INF/context.xml](https://github.com/YmraNaissur/JaySF/blob/master/JaySF/WebContent/META-INF/context.xml).
+2. Define resource reference in [WEB-INF/web.xml](https://github.com/YmraNaissur/JaySF/blob/master/JaySF/WebContent/WEB-INF/web.xml).
+3. Get connection and make sample query from Java code in [TestServlet.java](https://github.com/YmraNaissur/JaySF/blob/master/JaySF/src/com/naissur/jsf/jdbc/TestServlet.java). It simply displays all students' e-mail addresses in plain text format. But its purpose is only to test the connection has been established successfully.
+
+**Note:** to make all functionality work you will need **MySQL JDBC driver** and **Servlet-API** libraries. I put them into **WEB-INF/lib** directory. You can download them from there and put in the same directory of your project.
